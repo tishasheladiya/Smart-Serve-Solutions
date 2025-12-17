@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SmartServe | Payment</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-slate-100 text-gray-800">
+
+  <!-- Navbar -->
+  <nav class="bg-white shadow-md sticky top-0 z-50">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+      <h1 class="text-2xl font-bold text-blue-600">SmartServe</h1>
+      <ul class="flex gap-8 font-medium">
+        <li><a href="index.html" class="text-blue-600">Home</a></li>
+        <li><a href="services.html" class="hover:text-blue-600">Services</a></li>
+        <li><a href="payment.html" class="hover:text-blue-600">payment</a></li>
+        <li><a href="dashboard.html" class="hover:text-blue-600">dashboard</a></li>
+        <li><a href="login.html" class="hover:text-blue-600">Login</a></li>
+        <li><a href="register.html" class="hover:text-blue-600">Register</a></li>
+
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Payment Section -->
+  <section class="max-w-4xl mx-auto px-6 py-12">
+    <div class="bg-white rounded-3xl shadow-xl p-8">
+      <h2 class="text-3xl font-bold mb-6">Payment</h2>
+      <p class="text-gray-500 mb-8">Complete your payment securely</p>
+
+      <div class="grid md:grid-cols-2 gap-10">
+
+        <!-- Order Summary -->
+        <div class="bg-slate-50 rounded-2xl p-6">
+          <h3 class="text-xl font-semibold mb-4">Service Summary</h3>
+          <div class="space-y-3 text-gray-600">
+            <div class="flex justify-between">
+              <span>Service</span>
+              <span>Plumbing</span>
+            </div>
+            <div class="flex justify-between">
+              <span>Request ID</span>
+              <span>REQ102</span>
+            </div>
+            <div class="flex justify-between">
+              <span>Service Charge</span>
+              <span>₹800</span>
+            </div>
+            <hr />
+            <div class="flex justify-between font-semibold text-gray-800">
+              <span>Total Amount</span>
+              <span>₹800</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Payment Form -->
+        <div>
+          <h3 class="text-xl font-semibold mb-4">Payment Details</h3>
+          <form class="space-y-5">
+            <div>
+              <label class="block text-sm font-medium mb-1">Card Holder Name</label>
+              <input type="text" placeholder="Name on card" class="w-full px-4 py-3 border rounded-xl focus:ring-2 focus:ring-blue-500 outline-none" />
+            </div>
+
+            <div>
+              <label class="block text-sm font-medium mb-1">Card Number</label>
+              <input type="text" placeholder="1234 5678 9012 3456" class="w-full px-4 py-3 border rounded-xl focus:ring-2 focus:ring-blue-500 outline-none" />
+            </div>
+
+            <div class="grid grid-cols-2 gap-4">
+              <div>
+                <label class="block text-sm font-medium mb-1">Expiry Date</label>
+                <input type="text" placeholder="MM/YY" class="w-full px-4 py-3 border rounded-xl focus:ring-2 focus:ring-blue-500 outline-none" />
+              </div>
+              <div>
+                <label class="block text-sm font-medium mb-1">CVV</label>
+                <input type="password" placeholder="***" class="w-full px-4 py-3 border rounded-xl focus:ring-2 focus:ring-blue-500 outline-none" />
+              </div>
+            </div>
+
+            <button class="w-full bg-green-600 text-white py-3 rounded-xl hover:bg-green-700">Pay ₹800</button>
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+</body>
+</html>

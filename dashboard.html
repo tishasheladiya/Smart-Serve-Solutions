@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SmartServe | User Dashboard</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-slate-100 text-gray-800">
+
+  <!-- Navbar -->
+  <nav class="bg-white shadow-md sticky top-0 z-50">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+      <h1 class="text-2xl font-bold text-blue-600">SmartServe</h1>
+      <ul class="flex gap-8 font-medium">
+        <li><a href="index.html" class="text-blue-600">Home</a></li>
+        <li><a href="services.html" class="hover:text-blue-600">Services</a></li>
+        <li><a href="payment.html" class="hover:text-blue-600">payment</a></li>
+        <li><a href="dashboard.html" class="hover:text-blue-600">dashboard</a></li>
+        <li><a href="login.html" class="hover:text-blue-600">Login</a></li>
+        <li><a href="register.html" class="hover:text-blue-600">Register</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Main Dashboard -->
+  <main class="max-w-7xl mx-auto px-6 py-10">
+
+    <!-- Stats Cards -->
+    <div class="grid md:grid-cols-4 gap-6 mb-10">
+      <div class="bg-white rounded-2xl shadow p-6">
+        <p class="text-gray-500">Total Requests</p>
+        <h2 class="text-3xl font-bold">8</h2>
+      </div>
+      <div class="bg-white rounded-2xl shadow p-6">
+        <p class="text-gray-500">Pending</p>
+        <h2 class="text-3xl font-bold text-yellow-500">2</h2>
+      </div>
+      <div class="bg-white rounded-2xl shadow p-6">
+        <p class="text-gray-500">In Progress</p>
+        <h2 class="text-3xl font-bold text-blue-600">3</h2>
+      </div>
+      <div class="bg-white rounded-2xl shadow p-6">
+        <p class="text-gray-500">Completed</p>
+        <h2 class="text-3xl font-bold text-green-600">3</h2>
+      </div>
+    </div>
+
+    <!-- Quick Actions -->
+    <div class="flex flex-wrap gap-4 mb-8">
+      <a href="request-service.html" class="bg-blue-600 text-white px-6 py-3 rounded-xl hover:bg-blue-700">New Service Request</a>
+      <a href="services.html" class="bg-white border px-6 py-3 rounded-xl hover:bg-slate-50">View Services</a>
+    </div>
+
+    <!-- Recent Requests Table -->
+    <div class="bg-white rounded-2xl shadow overflow-x-auto">
+      <table class="min-w-full">
+        <thead class="bg-slate-100">
+          <tr>
+            <th class="text-left px-6 py-3 text-sm font-semibold">Request ID</th>
+            <th class="text-left px-6 py-3 text-sm font-semibold">Service</th>
+            <th class="text-left px-6 py-3 text-sm font-semibold">Date</th>
+            <th class="text-left px-6 py-3 text-sm font-semibold">Status</th>
+            <th class="text-left px-6 py-3 text-sm font-semibold">Action</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr class="border-t">
+            <td class="px-6 py-4">REQ101</td>
+            <td class="px-6 py-4">AC Repair</td>
+            <td class="px-6 py-4">12 Jan 2025</td>
+            <td class="px-6 py-4">
+              <span class="bg-blue-100 text-blue-600 px-3 py-1 rounded-full text-sm">In Progress</span>
+            </td>
+            <td class="px-6 py-4">
+              <span class="text-green-600">Paid</span>
+            </td>
+          </tr>
+          <tr class="border-t">
+            <td class="px-6 py-4">REQ102</td>
+            <td class="px-6 py-4">Plumbing</td>
+            <td class="px-6 py-4">15 Jan 2025</td>
+            <td class="px-6 py-4">
+              <span class="bg-yellow-100 text-yellow-600 px-3 py-1 rounded-full text-sm">Pending</span>
+            </td>
+            <td class="px-6 py-4">
+              <a href="payment.html" class="text-blue-600 hover:underline">Pay Now</a>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+  </main>
+
+</body>
+</html>

@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SmartServe | User Login</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body >
+    <!-- Navbar -->
+  <nav class="bg-white shadow-md sticky top-0 z-50">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+      <h1 class="text-2xl font-bold text-blue-600">SmartServe</h1>
+      <ul class="flex gap-8 font-medium">
+        <li><a href="index.html" class="text-blue-600">Home</a></li>
+        <li><a href="services.html" class="hover:text-blue-600">Services</a></li>
+        <li><a href="payment.html" class="hover:text-blue-600">payment</a></li>
+        <li><a href="dashboard.html" class="hover:text-blue-600">dashboard</a></li>
+        <li><a href="login.html" class="hover:text-blue-600">Login</a></li>
+        <li><a href="register.html" class="hover:text-blue-600">Register</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <div class="bg-gradient-to-br from-slate-50 to-slate-200 min-h-screen flex items-center justify-center">
+
+  <!-- Login Card -->
+  <div class="bg-white shadow-2xl rounded-3xl w-full max-w-md p-8">
+    <div class="text-center mb-8">
+      <h1 class="text-3xl font-bold text-blue-600">SmartServe</h1>
+      <p class="text-gray-500 mt-2">User Login</p>
+    </div>
+
+    <form class="space-y-5">
+      <div>
+        <label class="block text-sm font-medium mb-1">Email Address</label>
+        <input type="email" placeholder="Enter your email" class="w-full px-4 py-3 border rounded-xl focus:ring-2 focus:ring-blue-500 outline-none" />
+      </div>
+
+      <div>
+        <label class="block text-sm font-medium mb-1">Password</label>
+        <input type="password" placeholder="Enter your password" class="w-full px-4 py-3 border rounded-xl focus:ring-2 focus:ring-blue-500 outline-none" />
+      </div>
+
+      <div class="flex items-center justify-between text-sm">
+        <label class="flex items-center gap-2">
+          <input type="checkbox" class="rounded" /> Remember me
+        </label>
+        <a href="#" class="text-blue-600 hover:underline">Forgot password?</a>
+      </div>
+
+      <button class="w-full bg-blue-600 text-white py-3 rounded-xl hover:bg-blue-700 transition">Login</button>
+    </form>
+
+    <p class="text-center text-sm text-gray-500 mt-6">
+      Don’t have an account?
+      <a href="register.html" class="text-blue-600 font-medium hover:underline">Register</a>
+    </p>
+  </div>
+</div>
+</body>
+</html>
